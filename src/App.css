@@ -1,0 +1,41 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-main: #15181e;
+  --bg-alt: #13121f;
+  --bg-card: #413e6a;
+  --white: #fffffe;
+  --muted: rgba(255, 255, 254, 0.45);
+  --accent: #e900ce;
+  --yellow: #00cb5b;
+  --purple: #6a5d9a;
+  --font-display: "Bebas Neue", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  max-width: device-width;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--white);
+  font-family: var(--font-body);
+}
+
+.app {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
